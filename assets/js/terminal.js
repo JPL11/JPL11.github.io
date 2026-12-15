@@ -261,7 +261,7 @@
       neofetch: function () {
         write("        <span class='ok'>visitor</span>@<span class='ok'>jpl11</span>", "hdr");
         write("        ------------------");
-        write("        OS      : jpl11 2026.07 (Neuromorphic remix)");
+        write("        OS      : jpl11 2026.12 (Neuromorphic remix)");
         write("        Host    : GitHub Pages, free tier, proudly");
         write("        Kernel  : vanilla JS, no build step");
         write("        Uptime  : teaching since 2024, researching since 2023");
@@ -361,7 +361,7 @@
     // Boot banner — an affectionate parody of an HPC login-node MOTD.
     var now = new Date();
     var stamp = now.toDateString() + " " + now.toTimeString().slice(0, 8);
-    write("Welcome to jpl11 release 2026.07", "hdr");
+    write("Welcome to jpl11 release 2026.12", "hdr");
     write("                                      Based on Edge AI (Neuromorphic remix)");
     write("                                                               ID: #000001");
     write("---------------------------------------------------------------------------");
