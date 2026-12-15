@@ -58,6 +58,7 @@
         write("  <span class='ok'>opensource</span>   — packages + merged PRs");
         write("  <span class='ok'>experience</span>   — work history");
         write("  <span class='ok'>skills</span>       — technical skills");
+        write("  <span class='ok'>awards</span>       — scholarships & fellowships");
         write("  <span class='ok'>resume</span>       — open resume PDF");
         write("  <span class='ok'>contact</span> / <span class='ok'>social</span> — reach me");
         write("");
@@ -117,6 +118,14 @@
         write("  Software Engineer — Stay Positive                     2024 – 2026");
         write("");
         write("Full timeline: <a href='" + path("/experience/") + "'>" + path("/experience/") + "</a>", "warn");
+      },
+
+      awards: function () {
+        write("Honors & awards:", "hdr");
+        write("  President's Graduate Equity Fellowship — Cal Poly Pomona     Fall 2026 – Spring 2027");
+        write("  Nouhi Endowed Scholarship (ECE) — Cal Poly Pomona            Fall 2026");
+        write("");
+        write("Details: <a href='" + path("/experience/") + "'>" + path("/experience/") + "</a>", "warn");
       },
 
       skills: function () {
@@ -180,10 +189,11 @@
       squeue: function () {
         write("JOBID  PARTITION  NAME                    ST  TIME      NODELIST(REASON)", "hdr");
         write("2601   gpu-h100   spikeguard-rc           R   3-07:12   exp-h100-[03]");
+        write("2603   gpu-h100   event-jepa-world-model  R   0-19:44   exp-h100-[05]");
         write("2602   research   evcorrupt-camera-ready  PD  0:00      (ReviewerTwo)");
         write("2606   life       phd-applications        PD  0:00      (BeginTime=Fall-2027)");
         write("");
-        write("3 jobs; 1 running, 2 pending. Such is research.", "warn");
+        write("4 jobs; 2 running, 2 pending. Such is research.", "warn");
       },
 
       sbatch: function (args) {
@@ -270,7 +280,7 @@
 
       ls: function () {
         write("about.txt    projects/    opensource/    experience/    skills.txt");
-        write("resume.pdf   contact.txt  <span class='warn'>phd_dreams.sbatch</span>");
+        write("resume.pdf   contact.txt  awards.txt   <span class='warn'>phd_dreams.sbatch</span>");
       },
 
       cat: function (args) {

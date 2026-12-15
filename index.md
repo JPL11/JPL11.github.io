@@ -26,6 +26,7 @@ title: Home
   <aside class="hero-card profile-card">
     <img src="{{ site.profile.headshot | relative_url }}" alt="Headshot">
     <div class="profile-meta">
+      <div><strong>Currently:</strong> working on event-native JEPA and world models</div>
       <div><strong>Location:</strong> {{ site.profile.location }}</div>
       <div><strong>Website:</strong> <a href="{{ site.profile.website }}">{{ site.profile.website }}</a></div>
       <div><strong>GitHub:</strong> <a href="{{ site.profile.github }}">{{ site.profile.github }}</a></div>
