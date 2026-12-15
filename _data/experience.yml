@@ -3,8 +3,9 @@
   start: "Jan 2026"
   end: "Present"
   location: "Pomona, CA"
-  summary: "Teach upper-division lecture and lab courses on PIC18F microcontrollers, embedded C/assembly, and hardware interfacing."
+  summary: "Teach upper-division lecture and lab courses on microcontrollers, embedded C/assembly, and hardware interfacing, and led the course's modernization from the PIC18F architecture to the STM32 Arm Cortex-M4 platform."
   bullets:
+    - "Independently developed and tested 13 new STM32 Cortex-M4 laboratory assignments and revised the lecture materials to match the new platform."
     - "Teach digital I/O, timers, interrupts, ADC, PWM, and serial communication with hands-on lab demos."
     - "Design and grade quizzes, homework, lab demos, written exams, and practical midterm assessments."
     - "Hold office hours, mentor student projects, and explain embedded-systems concepts through structured feedback."

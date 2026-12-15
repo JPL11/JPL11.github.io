@@ -66,7 +66,7 @@ title: Home
     <a href="{{ '/projects/' | relative_url }}">View all</a>
   </div>
   <div class="card-grid">
-    {% for project in site.data.projects limit:2 %}
+    {% for project in site.data.projects limit:3 %}
     <div class="card">
       <h3>{{ project.name }}</h3>
       <div class="card-meta">{{ project.role }}</div>

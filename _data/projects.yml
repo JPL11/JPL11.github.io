@@ -9,6 +9,24 @@
     github: "https://github.com/JPL11/memory_qc_edge"
     paper: "https://papers.miccai.org/miccai-2026-sat/MedAgent_023.html"
 
+- name: "EvJEPA: Self-Supervised Event Encoders That Infer Hidden Motion (in progress)"
+  description: "A JEPA-style self-supervised objective for event cameras: the encoder sees a stream with a region of events removed and predicts, at hidden points and physical times, the trajectory that a frozen copy of itself reads from the complete stream, with query times expressed in the stream's own event clock. The goal is an encoder that learns motion from event timing without losing the geometry and semantics it already has."
+  role: "Research (first author) · manuscript in preparation"
+  highlights:
+    - "Cuts hidden-region trajectory error to 0.45× of dense feature prediction and 0.25× of continued supervision, in both seeds; the gains hold on two untouched recordings."
+    - "Keeps all 140 of the baseline's complete-input geometry conditions and its linear semantic readout; every comparison is preregistered with an independent replay, and the negatives are reported."
+  tech: ["PyTorch", "JEPA", "Self-Supervised Learning", "Event Cameras", "ViT"]
+  links: {}
+
+- name: "EvWM: Event-Camera World Models and How to Score Them (in progress)"
+  description: "A measurement study of latent world models that forecast future features of a frozen event encoder. It shows that the standard persistence-relative score can be won by feature jitter alone, proposes a scoring protocol built around skill over the best fitted linear forecaster, and uses it to run a preregistered model-size and data-scale study on real driving streams."
+  role: "Research (first author) · manuscript in preparation"
+  highlights:
+    - "Derives and confirms that a mean-reverting AR(1) map scores (1 − ρ₁)/2 without modelling the scene (0.355 predicted vs. 0.361 measured), which reverses an encoder ranking."
+    - "24-run size ladder (4 sizes × 3 seeds × 2 encoders) on 1,085 held-out stream chunks, with zero unstable runs: the largest models beat the best linear forecaster, though lower feature error does not yet improve downstream segmentation."
+  tech: ["PyTorch", "World Models", "Transformers", "Event Cameras", "HPC (Polaris / Expanse)"]
+  links: {}
+
 - name: "EvCorrupt-Bench: Runtime Corruption Detection for Event Cameras"
   description: "A benchmark and monitor study for detecting sensor corruption in event-camera streams at runtime: six physically modeled failure modes (leak-event hot pixels, mains flicker, activity bursts, dead regions, readout congestion, polarity faults) injected as timed episodes into 42 recordings across four sensor families, with leakage-safe injection and false-alarm-budgeted evaluation. Under revision for resubmission."
   role: "Research (first author)"

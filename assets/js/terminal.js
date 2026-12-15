@@ -86,6 +86,8 @@
         write("Research projects:", "hdr");
         write("  0. MemoryQC-Edge — on-device QC agent for MRI segmentation (MICCAI'26 MedAgent, accepted)");
         write("  1. Certified SemCom under compression — does the conformal guarantee survive quantization? (ICNC'27, accepted)");
+        write("  ★ EvJEPA — self-supervised event encoders that infer hidden motion (in progress)");
+        write("  ★ EvWM — event-camera world models and how to score them (in progress)");
         write("  2. EvCorrupt-Bench — runtime corruption detection for event cameras (under revision)");
         write("  3. SpikeGuard-RC — spiking reservoir safety monitor (in progress)");
         write("  4. evlab + quantcard — open-source tooling (pip installable)");
