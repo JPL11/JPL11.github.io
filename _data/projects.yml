@@ -46,14 +46,14 @@
   tech: ["SNN", "Reservoir Computing", "Event Cameras", "Edge AI"]
   links: {}
 
-- name: "FedCW: What Compression Does an Edge Federation Actually Need?"
-  description: "A measured federated-learning study on real hardware instead of simulation: a desktop, Raspberry Pi 5, Raspberry Pi 4, and Jetson Orin Nano train a shared autoencoder over live Wi-Fi with per-exchange wall-time and byte accounting, on a cosmic-ray sensor-network (CosmicWatch / CREDO) workload. Manuscript prepared for ICAIIC 2027."
-  role: "Research (first author) · ICAIIC 2027 submission"
+- name: "Federated CREDO Classifier on Eight Mismatched Edge Hosts (M.S. project)"
+  description: "A supervised four-class classifier of CREDO phone-camera cosmic-ray detections (artefacts, dots, tracks, worms), trained across eight physical edge hosts whose training speed differs by 89×, with the aggregation server on Azure. 18,398 labeled images come from 1,762 phones, and 59% of training phones hold only one or two images. Only model weights are exchanged. Manuscript in preparation."
+  role: "Research (first author) · M.S. project, advised by Prof. Yifan Wu"
   highlights:
-    - "Straggler economics: staleness-weighted asynchronous aggregation reaches 2.4× lower loss at equal wall clock on the most heterogeneous fleet, at a 5.5× higher steady-state wire rate."
-    - "Compression ladder with a recovered floor: naive int8 is the only wire format that degrades beyond run-to-run variation; error-feedback wires (quantized delta, top-k) match fp32 at 73–81% fewer bytes."
-    - "Links decide participation: under emulated LTE / LTE-M / NB-IoT, the compressed wire admits 1.6–3× more updates, and a server-side fp32 → fp16 → delta-int8 policy adapts per connection with no client-side logic."
-  tech: ["PyTorch", "Federated Learning", "Edge AI", "Update Compression", "Raspberry Pi / Jetson"]
+    - "The unit of local training decides whether the model learns: averaging per-phone copies reaches test macro-F1 0.269, while a relay schedule with asynchronous aggregation reaches 0.863."
+    - "A 20 s time quantum (the minimum time a host trains before it uploads) cuts model traffic from 181 MB to 56 MB at macro-F1 0.873, 0.051 below centralized training; the model scores 0.870 on phones it never trained on."
+    - "On a commercial Cat-M1 cellular link, the same quantum halves a Raspberry Pi 5's cellular traffic (10.4 MB to 5.2 MB). Presented at the Caltech booth at SC26."
+  tech: ["PyTorch", "Federated Learning", "Edge AI", "Raspberry Pi / Jetson", "Azure", "Cellular (Cat-M1)"]
   links:
     github: "https://github.com/JPL11/CosmicWatch"
 

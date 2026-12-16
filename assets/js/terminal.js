@@ -92,7 +92,7 @@
         write("  3. SpikeGuard-RC — spiking reservoir safety monitor (in progress)");
         write("  4. evlab + quantcard — open-source tooling (pip installable)");
         write("  5. SpikeAdapt-SC — spiking semantic communication over UAV A2G links");
-        write("  6. FedCW — measured FL compression study on real edge hardware (ICAIIC'27 submission)");
+        write("  6. Federated CREDO classifier — 8 mismatched edge hosts, Azure server (M.S. project)");
         write("");
         write("Full cards: <a href='" + path("/projects/") + "'>" + path("/projects/") + "</a>", "warn");
       },
