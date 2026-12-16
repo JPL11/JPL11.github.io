@@ -67,13 +67,3 @@
   tech: ["PyTorch", "SNN", "Semantic Communication", "UAV / A2G Channels", "Radar / DoA", "Edge AI"]
   links:
     github: "https://github.com/JPL11/SpikeAdapt-SC"
-
-- name: "PokeAgent Speedrun"
-  description: "Open-source Pokémon Emerald speedrunning agent with 4 agent scaffolds (four-module, simple, ReAct, ClaudePlays) and a multiprocess emulator/agent architecture for stable long-horizon execution."
-  role: "Open Source / Agent Systems"
-  highlights:
-    - "Documented lightweight simple pipeline runs 3–5× faster and retains the last 20 actions for compact action history."
-    - "Production-oriented execution paths including no-ocr mode and automated gameplay recording at 30 FPS."
-  tech: ["Python", "Agents", "LLMs"]
-  links: {}
-
