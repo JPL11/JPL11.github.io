@@ -115,6 +115,7 @@
       experience: function () {
         write("Recent roles:", "hdr");
         write("  Adjunct Lecturer — Cal Poly Pomona (ECE 3301/L)       2026 – Present");
+        write("  PI & Project Lead — NSF NAIRR Pilot (5,500 GPU-h)     2026 – Present");
         write("  Course Support — Break Through Tech @ Cornell Tech    2026 – Present");
         write("  Tech Fellow — CodePath (AI201, AI301, TIP, Cyber)     2024 – Present");
         write("  Software Engineer — Stay Positive                     2024 – 2026");
@@ -126,6 +127,7 @@
         write("Honors & awards:", "hdr");
         write("  President's Graduate Equity Fellowship — Cal Poly Pomona     Fall 2026 – Spring 2027");
         write("  Nouhi Endowed Scholarship (ECE) — Cal Poly Pomona            Fall 2026");
+        write("  NSF NAIRR Pilot — 3 start-up allocations, 5,500 GPU-hours    2026 – Present");
         write("");
         write("Details: <a href='" + path("/experience/") + "'>" + path("/experience/") + "</a>", "warn");
       },

@@ -10,6 +10,17 @@
     - "Design and grade quizzes, homework, lab demos, written exams, and practical midterm assessments."
     - "Hold office hours, mentor student projects, and explain embedded-systems concepts through structured feedback."
 
+- role: "PI and Project Lead, NSF NAIRR Pilot"
+  org: "National Artificial Intelligence Research Resource (NAIRR) Pilot · SDSC Expanse"
+  start: "2026"
+  end: "Present"
+  location: "Remote"
+  summary: "Secured three NAIRR Pilot start-up allocations totaling 5,500 GPU-hours on SDSC Expanse for semantic communication and event-camera research, with Dr. Max Shirazi as faculty collaborator."
+  bullets:
+    - "Awards: NAIRR260102 (1,500 GPU-hours), NAIRR260416 (2,000 GPU-hours), and NAIRR260512 (2,000 GPU-hours, active through January 2027)."
+    - "Wrote each proposal, managed the compute budget, and filed final reports on the completed awards."
+    - "Attended the NAIRR Pilot Annual Meeting in March 2026 with NSF-funded travel."
+
 - role: "Course Support, Machine Learning Foundations"
   org: "Break Through Tech at Cornell Tech"
   start: "May 2026"
